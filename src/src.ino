@@ -1,14 +1,7 @@
 #include "EepromTools.h"
 
-class CTest
-{
-public:
-  int m_Value = 1;
-};
-
-uint8_t*    m_pArray1 = nullptr;
-uint8_t*    m_pArray2 = nullptr;
-ByteBuffer* m_pBuffer = nullptr;
+uint8_t* m_pArray1 = nullptr;
+uint8_t* m_pArray2 = nullptr;
 
 void setup ()
 {
@@ -33,7 +26,6 @@ void setup ()
   int32_t   valueI32  = 0;
 
   EepromTools::ReadBytesAndMovePtr (address, 2, m_pArray1, false);
-  EepromTools::ReadBytesAndMovePtr (address, 2, m_pBuffer, false);
   EepromTools::ReadValueAndMovePtr (address, valueB);
   EepromTools::ReadValueAndMovePtr (address, valueUI8);
   EepromTools::ReadValueAndMovePtr (address, valueI8);
@@ -43,7 +35,6 @@ void setup ()
   EepromTools::ReadValueAndMovePtr (address, valueI32,  false);
 
   EepromTools::WriteBytesAndMovePtr (address, 2, m_pArray2, false);
-  EepromTools::WriteBytesAndMovePtr (address, 2, m_pBuffer, false);
   EepromTools::WriteValueAndMovePtr (address, valueB);
   EepromTools::WriteValueAndMovePtr (address, valueUI8);
   EepromTools::WriteValueAndMovePtr (address, valueI8);

@@ -3,8 +3,6 @@
 
 #include <Arduino.h>
 
-#include <ByteBuffer.h>
-
 class EepromTools
 {
 private:
@@ -36,12 +34,6 @@ public:
                                     uint16_t  i_ByteCount,
                                     uint8_t*  i_pDestination,
                                     bool      i_InvertByteOrder);
-
-  // Read the specified number of bytes from the EEPROM to the given destination buffer and move the address forward.
-  static bool ReadBytesAndMovePtr ( uint16_t&   io_Address,
-                                    uint16_t    i_ByteCount,
-                                    ByteBuffer* i_pDestination,
-                                    bool        i_InvertByteOrder);
 
   // Read a BOOL value from the EEPROM and move the pointer forward.
   static bool ReadValueAndMovePtr ( uint16_t& io_Address,
@@ -80,12 +72,6 @@ public:
                                     uint16_t  i_ByteCount,
                                     uint8_t*  i_pSource,
                                     bool      i_InvertByteOrder);
-
-  // Write the specified number of bytes from the given source buffer to the EEPROM and move the address forward.
-  static bool WriteBytesAndMovePtr (uint16_t&   io_Address,
-                                    uint16_t    i_ByteCount,
-                                    ByteBuffer* i_pSource,
-                                    bool        i_InvertByteOrder);
 
   // Write a BOOL value into the EEPROM and move the pointer forward.
   static bool WriteValueAndMovePtr (uint16_t& io_Address,
