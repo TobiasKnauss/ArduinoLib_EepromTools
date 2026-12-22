@@ -1,0 +1,24 @@
+{
+  "name": "EepromTools",
+  "version": "0.2.0",
+  "description": "Auxiliary methods for reading from and writing to EEPROM.",
+  "keywords": ["Arduino", "EEPROM", "read", "write", "checksum", "crc"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TobiasKnauss/ArduinoLib_EepromTools"
+  },
+  "authors": [
+    {
+      "name": "Tobias Knauss",
+      "email": "tobias.knauss@web.de"
+    }
+  ],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "atmelavr",
+  "headers": "EepromTools.h",
+  "dependencies": {
+    "frankboesing/FastCRC": "^1.41",
+    "tobiasknauss/ByteOrder": "^0.3.0"
+  }
+}
