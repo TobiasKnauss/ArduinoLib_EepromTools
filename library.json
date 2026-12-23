@@ -1,6 +1,6 @@
 {
   "name": "EepromTools",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Auxiliary methods for reading from and writing to EEPROM, calculating checksum of EEPROM data, erasing an EEPROM range.",
   "keywords": ["Arduino", "EEPROM", "read", "write", "checksum", "crc"],
   "repository": {
