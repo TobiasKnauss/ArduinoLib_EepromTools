@@ -18,7 +18,7 @@ The byte order of `uint16_t`, `int16_t`, `uint32_t`, `int32_t`, and the bytes fr
 ## Usage
 The class has no constructor; all methods are `static`.
 
-The EEPROM address is taken as a `uint16_t&` reference, therefore no constants can be used, but that's not the intention anyway.\
+The functions of the class take the EEPROM address as a `uint16_t&` reference, therefore no constants or literals can be used, but that's not the intention anyway.\
 The purpose of the functions is reading and writing multiple values in a row, without having to calculate the next address manually, because the address is automatically incremented according to the size of the read/written value or data.
 
 Example for writing and checksum calculation:
